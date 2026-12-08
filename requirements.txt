@@ -1,5 +1,5 @@
 flask
 gunicorn
-tensorflow-cpu==2.19.0
+tensorflow-cpu==2.22.0
 numpy<2.2
 pillow
